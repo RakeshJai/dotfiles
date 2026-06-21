@@ -19,5 +19,10 @@ hl.env("XDG_CURRENT_DESKTOP", "Hyprland")
 hl.env("XDG_SESSION_TYPE", "wayland")
 hl.env("XDG_SESSION_DESKTOP", "Hyprland")
 
+-- Intel GPU hardware acceleration
+hl.env("LIBVA_DRIVER_NAME", "iHD")
+hl.env("VDPAU_DRIVER", "vaapi")
+hl.env("MOZ_DISABLE_RDD_SANDBOX", "1")
+
 -- Others
 hl.env("_JAVA_AWT_WM_NONREPARENTING", "1")

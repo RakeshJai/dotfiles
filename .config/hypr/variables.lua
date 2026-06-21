@@ -9,7 +9,7 @@ return {
     terminal                   = "foot",
     browser                    = "brave",
     editor                     = "code",
-    fileExplorer               = "dolphin",
+    fileExplorer               = "nautilus",
     audioSettings              = "pavucontrol",
 
     -- Touchpad

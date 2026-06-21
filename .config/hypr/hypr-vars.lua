@@ -1,1 +1,1 @@
-return {}
+/home/rakesh/.config/caelestia/hypr-vars.lua
