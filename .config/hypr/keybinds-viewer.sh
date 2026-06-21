@@ -1,0 +1,31 @@
+#!/bin/bash
+
+KEYBINDS=(
+    "── Apps ──────────────────────────────── Workspaces ───────────────────────"
+    "  SUPER + Return    Terminal              SUPER + [1-0]      Go to workspace"
+    "  SUPER + W         Browser               SUPER + ALT+[1-0]  Move win to ws"
+    "  SUPER + C         VS Code                CTRL+SUPER + ←/→   Prev/Next ws"
+    "  SUPER + E         File Explorer"
+    "  SUPER + P         LocalSend             ── Special Workspaces ─────────────"
+    "  CTRL + ALT + V    Audio Settings        SUPER + S          Special ws"
+    "                                          SUPER + M          Music"
+    "── Windows ─────────────────────────     SUPER + D          Communication"
+    "  SUPER + Q         Close window          SUPER + R          Todo (Planify)"
+    "  SUPER + F         Fullscreen            CTRL+Shift+Esc     Sys Monitor"
+    "  SUPER + ALT + F   Maximized"
+    "  SUPER + ALT + Space  Toggle floating    ── Utilities ─────────────────────"
+    "  SUPER + Z         Move window           SUPER + N          Sidebar"
+    "  SUPER + X         Resize window         SUPER + K          Show panels"
+    "  SUPER + ALT + \\    PiP window           CTRL + ALT + Del   Session menu"
+    "  SUPER + U         Ungroup               CTRL + ALT + C     Clear notifs"
+    "  SUPER + Comma     Toggle group          SUPER + V          Clipboard"
+    "  SUPER + L         Lock                  SUPER + Period     Emoji picker"
+    "                                          Print              Screenshot"
+    "                                          SUPER + Shift + S  Freeze screenshot"
+    "                                          SUPER + ALT + R    Record (area)"
+    "                                          CTRL + ALT + R     Record (full)"
+    "                                          SUPER + Shift + C  Color picker"
+    "                                          SUPER + grave      Keybinds"
+)
+
+printf '%s\n' "${KEYBINDS[@]}" | fuzzel --dmenu --width 80 --lines 30 --prompt ""

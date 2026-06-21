@@ -1,0 +1,92 @@
+# Sensitive data - never commit these
+*.token
+*.secret
+*.key
+*.pem
+*.crt
+*credentials*
+*passwords*
+api_key*
+apikey*
+secret_key*
+
+# Cache directories
+.cache/
+*.cache
+thumbs.db
+
+# Runtime/state files
+*.pid
+*.lock
+*.sock
+*.swp
+*.swo
+*~
+
+# Browser profiles (contain cookies, sessions, etc.)
+.brave*/
+.mozilla*/
+.mozilla*
+.chromium*/
+
+# Large binary files
+*.iso
+*.img
+*.tar.gz
+*.zip
+*.rar
+
+# Video/Audio cache
+*.mp4
+*.mp3
+*.wav
+*.ogg
+
+# Image files (profile pictures, etc.)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.ico
+*.webp
+face
+
+# Editor state
+.vscode/
+*.code-workspace
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SDDM theme (you have this separately)
+sddm-astronaut-theme/
+
+# Dots hyprland project (already on GitHub)
+dots-hyprland/
+
+# Games
+Games/
+
+# Cache directories in home
+.cache/
+.local/share/Trash/
+.local/share/recently-used.xbel
+
+# Hyprland socket/runtime
+*.sock
+
+# Fish variables (contains history)
+fish_variables
+
+# Htop config (may contain sensitive info)
+htop/htoprc
+
+# GTK bookmarks (contains paths)
+gtk-3.0/bookmarks
+gtk-3.0/recently-used.xbel
+gtk-4.0/bookmarks
+gtk-4.0/recently-used.xbel
